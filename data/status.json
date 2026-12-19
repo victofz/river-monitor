@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-19 09:11 UTC",
+ "updated_utc": "2026-12-19 10:43 UTC",
  "season_year": 2026,
  "season_label": "2026/27",
  "n_stations": 50,
@@ -74,7 +74,7 @@
    "p99": 302.0,
    "n_seasons": 47,
    "last_date": "2026-12-19",
-   "last_value": 104.2,
+   "last_value": 102.0,
    "days_since": 0,
    "status": "elevado",
    "cei_now": 3581.23,
