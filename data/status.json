@@ -1,14 +1,14 @@
 {
- "updated_utc": "2026-12-27 03:19 UTC",
+ "updated_utc": "2026-12-27 04:18 UTC",
  "season_year": 2026,
  "season_label": "2026/27",
  "n_stations": 50,
  "n_fresh": 42,
  "status_counts": {
   "normal": 35,
-  "elevado": 4,
-  "alto": 3,
-  "extremo": 4,
+  "elevado": 2,
+  "alto": 2,
+  "extremo": 7,
   "sem_dado": 4
  },
  "stations": [
@@ -27,13 +27,13 @@
    "p97": 1102.048,
    "p99": 1807.788,
    "n_seasons": 21,
-   "last_date": "2026-12-26",
-   "last_value": 249.04,
-   "days_since": 1,
+   "last_date": "2026-12-27",
+   "last_value": 431.0,
+   "days_since": 0,
    "status": "normal",
    "cei_now": 24655.85,
    "cei_pct_rank": 81.0,
-   "season_day": 178
+   "season_day": 179
   },
   {
    "code": "73390000",
@@ -51,7 +51,7 @@
    "p99": 174.33,
    "n_seasons": 20,
    "last_date": "2026-12-26",
-   "last_value": 46.78,
+   "last_value": 46.81,
    "days_since": 1,
    "status": "normal",
    "cei_now": 2212.69,
@@ -74,7 +74,7 @@
    "p99": 302.0,
    "n_seasons": 47,
    "last_date": "2026-12-26",
-   "last_value": 52.57,
+   "last_value": 54.42,
    "days_since": 1,
    "status": "normal",
    "cei_now": 3581.23,
@@ -97,7 +97,7 @@
    "p99": 8145.523,
    "n_seasons": 21,
    "last_date": "2026-12-26",
-   "last_value": 75.18,
+   "last_value": 75.17,
    "days_since": 1,
    "status": "normal",
    "cei_now": 48556.13,
@@ -142,13 +142,13 @@
    "p97": 7334.204,
    "p99": 11419.606,
    "n_seasons": 16,
-   "last_date": "2026-12-26",
-   "last_value": 1908.46,
-   "days_since": 1,
+   "last_date": "2026-12-27",
+   "last_value": 2410.84,
+   "days_since": 0,
    "status": "normal",
    "cei_now": 78355.66,
    "cei_pct_rank": 81.2,
-   "season_day": 178
+   "season_day": 179
   },
   {
    "code": "74800000",
@@ -165,13 +165,13 @@
    "p97": 10497.999,
    "p99": 15900.216,
    "n_seasons": 43,
-   "last_date": "2026-12-26",
-   "last_value": 2481.17,
-   "days_since": 1,
+   "last_date": "2026-12-27",
+   "last_value": 2468.8,
+   "days_since": 0,
    "status": "normal",
    "cei_now": 113654.79,
    "cei_pct_rank": 83.7,
-   "season_day": 178
+   "season_day": 179
   },
   {
    "code": "75230000",
@@ -188,13 +188,13 @@
    "p97": 618.817,
    "p99": 928.355,
    "n_seasons": 84,
-   "last_date": "2026-12-26",
-   "last_value": 199.71,
-   "days_since": 1,
+   "last_date": "2026-12-27",
+   "last_value": 183.66,
+   "days_since": 0,
    "status": "normal",
    "cei_now": 5289.17,
    "cei_pct_rank": 82.1,
-   "season_day": 178
+   "season_day": 179
   },
   {
    "code": "75290000",
@@ -211,13 +211,13 @@
    "p97": 219.702,
    "p99": 321.57,
    "n_seasons": 21,
-   "last_date": "2026-12-26",
-   "last_value": 77.32,
-   "days_since": 1,
+   "last_date": "2026-12-27",
+   "last_value": 70.55,
+   "days_since": 0,
    "status": "normal",
    "cei_now": 1879.55,
    "cei_pct_rank": 90.5,
-   "season_day": 178
+   "season_day": 179
   },
   {
    "code": "75500000",
@@ -257,13 +257,13 @@
    "p97": 11115.575,
    "p99": 16185.475,
    "n_seasons": 29,
-   "last_date": "2026-12-26",
-   "last_value": 3579.43,
-   "days_since": 1,
+   "last_date": "2026-12-27",
+   "last_value": 3356.94,
+   "days_since": 0,
    "status": "normal",
    "cei_now": 40530.86,
    "cei_pct_rank": 69.0,
-   "season_day": 178
+   "season_day": 179
   },
   {
    "code": "75780000",
@@ -280,13 +280,13 @@
    "p97": 12512.74,
    "p99": 18636.709,
    "n_seasons": 28,
-   "last_date": "2026-12-26",
-   "last_value": 4480.23,
-   "days_since": 1,
+   "last_date": "2026-12-27",
+   "last_value": 4209.81,
+   "days_since": 0,
    "status": "normal",
    "cei_now": 55887.37,
    "cei_pct_rank": 75.0,
-   "season_day": 178
+   "season_day": 179
   },
   {
    "code": "75900000",
@@ -326,13 +326,13 @@
    "p97": 242.952,
    "p99": 336.459,
    "n_seasons": 26,
-   "last_date": "2026-12-26",
-   "last_value": 497.21,
-   "days_since": 1,
+   "last_date": "2026-12-27",
+   "last_value": 711.46,
+   "days_since": 0,
    "status": "extremo",
-   "cei_now": 1280.03,
-   "cei_pct_rank": 69.2,
-   "season_day": 178
+   "cei_now": 1750.75,
+   "cei_pct_rank": 80.8,
+   "season_day": 179
   },
   {
    "code": "76300000",
@@ -349,13 +349,13 @@
    "p97": 569.418,
    "p99": 830.992,
    "n_seasons": 59,
-   "last_date": "2026-12-26",
-   "last_value": 854.78,
-   "days_since": 1,
+   "last_date": "2026-12-27",
+   "last_value": 968.51,
+   "days_since": 0,
    "status": "extremo",
-   "cei_now": 2545.15,
-   "cei_pct_rank": 67.8,
-   "season_day": 178
+   "cei_now": 2944.24,
+   "cei_pct_rank": 69.5,
+   "season_day": 179
   },
   {
    "code": "76310000",
@@ -372,13 +372,13 @@
    "p97": 1235.614,
    "p99": 1864.924,
    "n_seasons": 59,
-   "last_date": "2026-12-26",
-   "last_value": 1746.16,
-   "days_since": 1,
-   "status": "alto",
-   "cei_now": 4600.98,
-   "cei_pct_rank": 62.7,
-   "season_day": 178
+   "last_date": "2026-12-27",
+   "last_value": 2074.76,
+   "days_since": 0,
+   "status": "extremo",
+   "cei_now": 5443.48,
+   "cei_pct_rank": 66.1,
+   "season_day": 179
   },
   {
    "code": "76560000",
@@ -395,13 +395,13 @@
    "p97": 2498.368,
    "p99": 3557.683,
    "n_seasons": 59,
-   "last_date": "2026-12-26",
-   "last_value": 1176.91,
-   "days_since": 1,
+   "last_date": "2026-12-27",
+   "last_value": 1262.85,
+   "days_since": 0,
    "status": "normal",
    "cei_now": 12459.45,
    "cei_pct_rank": 78.0,
-   "season_day": 178
+   "season_day": 179
   },
   {
    "code": "76700000",
@@ -464,13 +464,13 @@
    "p97": 708.364,
    "p99": 991.61,
    "n_seasons": 86,
-   "last_date": "2026-12-26",
-   "last_value": 662.37,
-   "days_since": 1,
-   "status": "elevado",
-   "cei_now": 773.96,
-   "cei_pct_rank": 40.7,
-   "season_day": 178
+   "last_date": "2026-12-27",
+   "last_value": 792.12,
+   "days_since": 0,
+   "status": "alto",
+   "cei_now": 857.72,
+   "cei_pct_rank": 41.9,
+   "season_day": 179
   },
   {
    "code": "76800000",
@@ -487,13 +487,13 @@
    "p97": 3552.27,
    "p99": 4655.01,
    "n_seasons": 62,
-   "last_date": "2026-12-26",
-   "last_value": 1892.1,
-   "days_since": 1,
+   "last_date": "2026-12-27",
+   "last_value": 2026.25,
+   "days_since": 0,
    "status": "normal",
    "cei_now": 11652.52,
    "cei_pct_rank": 75.8,
-   "season_day": 178
+   "season_day": 179
   },
   {
    "code": "77150000",
@@ -510,13 +510,13 @@
    "p97": 16583.727,
    "p99": 20799.366,
    "n_seasons": 43,
-   "last_date": "2026-12-26",
-   "last_value": 10356.79,
-   "days_since": 1,
+   "last_date": "2026-12-27",
+   "last_value": 10157.62,
+   "days_since": 0,
    "status": "normal",
    "cei_now": 11701.96,
    "cei_pct_rank": 58.1,
-   "season_day": 178
+   "season_day": 179
   },
   {
    "code": "77500000",
@@ -533,13 +533,13 @@
    "p97": 731.878,
    "p99": 1263.653,
    "n_seasons": 33,
-   "last_date": "2026-12-26",
-   "last_value": 3081.35,
-   "days_since": 1,
+   "last_date": "2026-12-27",
+   "last_value": 3494.6,
+   "days_since": 0,
    "status": "extremo",
-   "cei_now": 7612.19,
-   "cei_pct_rank": 78.8,
-   "season_day": 178
+   "cei_now": 10387.83,
+   "cei_pct_rank": 81.8,
+   "season_day": 179
   },
   {
    "code": "79400000",
@@ -556,13 +556,13 @@
    "p97": 139.561,
    "p99": 188.607,
    "n_seasons": 32,
-   "last_date": "2026-12-26",
-   "last_value": 175.91,
-   "days_since": 1,
-   "status": "alto",
-   "cei_now": 704.29,
-   "cei_pct_rank": 71.9,
-   "season_day": 178
+   "last_date": "2026-12-27",
+   "last_value": 267.49,
+   "days_since": 0,
+   "status": "extremo",
+   "cei_now": 835.08,
+   "cei_pct_rank": 81.2,
+   "season_day": 179
   },
   {
    "code": "85400000",
@@ -579,13 +579,13 @@
    "p97": 1465.106,
    "p99": 2190.556,
    "n_seasons": 86,
-   "last_date": "2026-12-26",
-   "last_value": 501.02,
-   "days_since": 1,
+   "last_date": "2026-12-27",
+   "last_value": 509.32,
+   "days_since": 0,
    "status": "normal",
    "cei_now": 19649.97,
    "cei_pct_rank": 93.0,
-   "season_day": 178
+   "season_day": 179
   },
   {
    "code": "85642000",
@@ -603,7 +603,7 @@
    "p99": 3185.876,
    "n_seasons": 45,
    "last_date": "2026-12-27",
-   "last_value": 1321.14,
+   "last_value": 1323.91,
    "days_since": 0,
    "status": "normal",
    "cei_now": 12066.88,
@@ -648,13 +648,13 @@
    "p97": 128.141,
    "p99": 233.136,
    "n_seasons": 86,
-   "last_date": "2026-12-26",
-   "last_value": 11.52,
-   "days_since": 1,
+   "last_date": "2026-12-27",
+   "last_value": 13.43,
+   "days_since": 0,
    "status": "normal",
    "cei_now": 690.35,
    "cei_pct_rank": 50.0,
-   "season_day": 178
+   "season_day": 179
   },
   {
    "code": "86305000",
@@ -671,13 +671,13 @@
    "p97": 764.14,
    "p99": 1261.729,
    "n_seasons": 23,
-   "last_date": "2026-12-26",
-   "last_value": 101.75,
-   "days_since": 1,
+   "last_date": "2026-12-27",
+   "last_value": 153.0,
+   "days_since": 0,
    "status": "normal",
    "cei_now": 16546.72,
    "cei_pct_rank": 95.7,
-   "season_day": 178
+   "season_day": 179
   },
   {
    "code": "86448000",
@@ -694,13 +694,13 @@
    "p97": 1350.92,
    "p99": 2249.84,
    "n_seasons": 23,
-   "last_date": "2026-12-26",
-   "last_value": 163.38,
-   "days_since": 1,
+   "last_date": "2026-12-27",
+   "last_value": 230.0,
+   "days_since": 0,
    "status": "normal",
    "cei_now": 31420.94,
    "cei_pct_rank": 100.0,
-   "season_day": 178
+   "season_day": 179
   },
   {
    "code": "86470800",
@@ -717,13 +717,13 @@
    "p97": 1405.72,
    "p99": 2283.544,
    "n_seasons": 23,
-   "last_date": "2026-12-26",
-   "last_value": 184.58,
-   "days_since": 1,
+   "last_date": "2026-12-27",
+   "last_value": 341.0,
+   "days_since": 0,
    "status": "normal",
    "cei_now": 30175.32,
    "cei_pct_rank": 95.7,
-   "season_day": 178
+   "season_day": 179
   },
   {
    "code": "86500000",
@@ -740,13 +740,13 @@
    "p97": 234.9,
    "p99": 429.703,
    "n_seasons": 86,
-   "last_date": "2026-12-26",
-   "last_value": 25.28,
-   "days_since": 1,
+   "last_date": "2026-12-27",
+   "last_value": 25.93,
+   "days_since": 0,
    "status": "normal",
    "cei_now": 5469.75,
    "cei_pct_rank": 94.2,
-   "season_day": 178
+   "season_day": 179
   },
   {
    "code": "86510000",
@@ -763,13 +763,13 @@
    "p97": 1725.13,
    "p99": 2902.021,
    "n_seasons": 86,
-   "last_date": "2026-12-26",
-   "last_value": 194.09,
-   "days_since": 1,
+   "last_date": "2026-12-27",
+   "last_value": 117.69,
+   "days_since": 0,
    "status": "normal",
    "cei_now": 33309.48,
    "cei_pct_rank": 93.0,
-   "season_day": 178
+   "season_day": 179
   },
   {
    "code": "86560000",
@@ -809,13 +809,13 @@
    "p97": 2136.9,
    "p99": 3855.19,
    "n_seasons": 66,
-   "last_date": "2026-12-26",
-   "last_value": 312.01,
-   "days_since": 1,
+   "last_date": "2026-12-27",
+   "last_value": 177.98,
+   "days_since": 0,
    "status": "normal",
    "cei_now": 39988.56,
    "cei_pct_rank": 90.9,
-   "season_day": 178
+   "season_day": 179
   },
   {
    "code": "86881000",
@@ -832,13 +832,13 @@
    "p97": 1302.0,
    "p99": 1322.82,
    "n_seasons": 66,
-   "last_date": "2026-12-26",
-   "last_value": 313.44,
-   "days_since": 1,
+   "last_date": "2026-12-27",
+   "last_value": 326.07,
+   "days_since": 0,
    "status": "normal",
    "cei_now": 2723.97,
    "cei_pct_rank": 89.4,
-   "season_day": 178
+   "season_day": 179
   },
   {
    "code": "86895000",
@@ -855,13 +855,13 @@
    "p97": 2759.302,
    "p99": 4990.33,
    "n_seasons": 48,
-   "last_date": "2026-12-26",
-   "last_value": 404.34,
-   "days_since": 1,
+   "last_date": "2026-12-27",
+   "last_value": 451.12,
+   "days_since": 0,
    "status": "normal",
    "cei_now": 47118.1,
    "cei_pct_rank": 91.7,
-   "season_day": 178
+   "season_day": 179
   },
   {
    "code": "86950000",
@@ -924,13 +924,13 @@
    "p97": 209.107,
    "p99": 396.226,
    "n_seasons": 84,
-   "last_date": "2026-12-26",
-   "last_value": 13.91,
-   "days_since": 1,
+   "last_date": "2026-12-27",
+   "last_value": 15.41,
+   "days_since": 0,
    "status": "normal",
    "cei_now": 1192.42,
    "cei_pct_rank": 48.8,
-   "season_day": 178
+   "season_day": 179
   },
   {
    "code": "87170000",
@@ -947,13 +947,13 @@
    "p97": 393.452,
    "p99": 639.176,
    "n_seasons": 48,
-   "last_date": "2026-12-26",
-   "last_value": 23.45,
-   "days_since": 1,
+   "last_date": "2026-12-27",
+   "last_value": 29.31,
+   "days_since": 0,
    "status": "normal",
    "cei_now": 2609.65,
    "cei_pct_rank": 68.8,
-   "season_day": 178
+   "season_day": 179
   },
   {
    "code": "87270000",
@@ -994,7 +994,7 @@
    "p99": 318.1,
    "n_seasons": 33,
    "last_date": "2026-12-27",
-   "last_value": 116.0,
+   "last_value": 117.2,
    "days_since": 0,
    "status": "normal",
    "cei_now": 462.76,
@@ -1039,13 +1039,13 @@
    "p97": 278.345,
    "p99": 354.131,
    "n_seasons": 81,
-   "last_date": "2026-12-26",
-   "last_value": 47.89,
-   "days_since": 1,
+   "last_date": "2026-12-27",
+   "last_value": 47.28,
+   "days_since": 0,
    "status": "normal",
    "cei_now": 1337.93,
    "cei_pct_rank": 86.4,
-   "season_day": 178
+   "season_day": 179
   },
   {
    "code": "87382000",
@@ -1062,13 +1062,13 @@
    "p97": 323.315,
    "p99": 460.279,
    "n_seasons": 53,
-   "last_date": "2026-12-26",
-   "last_value": 56.23,
-   "days_since": 1,
+   "last_date": "2026-12-27",
+   "last_value": 56.72,
+   "days_since": 0,
    "status": "normal",
    "cei_now": 1134.57,
    "cei_pct_rank": 67.9,
-   "season_day": 178
+   "season_day": 179
   },
   {
    "code": "87399000",
@@ -1085,13 +1085,13 @@
    "p97": 96.092,
    "p99": 128.691,
    "n_seasons": 47,
-   "last_date": "2026-12-26",
-   "last_value": 31.19,
-   "days_since": 1,
+   "last_date": "2026-12-27",
+   "last_value": 33.44,
+   "days_since": 0,
    "status": "normal",
    "cei_now": 428.26,
    "cei_pct_rank": 89.4,
-   "season_day": 178
+   "season_day": 179
   },
   {
    "code": "87450100",
@@ -1131,13 +1131,13 @@
    "p97": 1849.531,
    "p99": 2699.0,
    "n_seasons": 61,
-   "last_date": "2026-12-26",
-   "last_value": 1294.5,
-   "days_since": 1,
-   "status": "elevado",
-   "cei_now": 0.0,
-   "cei_pct_rank": 13.1,
-   "season_day": 178
+   "last_date": "2026-12-27",
+   "last_value": 2071.41,
+   "days_since": 0,
+   "status": "alto",
+   "cei_now": 221.88,
+   "cei_pct_rank": 21.3,
+   "season_day": 179
   },
   {
    "code": "88260000",
@@ -1154,13 +1154,13 @@
    "p97": 852.32,
    "p99": 1296.355,
    "n_seasons": 11,
-   "last_date": "2026-12-26",
-   "last_value": 1180.67,
-   "days_since": 1,
-   "status": "alto",
-   "cei_now": 8116.09,
+   "last_date": "2026-12-27",
+   "last_value": 1842.03,
+   "days_since": 0,
+   "status": "extremo",
+   "cei_now": 9119.95,
    "cei_pct_rank": 90.9,
-   "season_day": 178
+   "season_day": 179
   }
  ]
 }
